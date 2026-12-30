@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TICKET PLAY - 티켓 판매 사이트</title>
+
+  <!-- CSS 디자인 파일 연결하기 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 맨 위쪽 메뉴 -->
+  <header class="header">
+    <div class="logo">🎟️ TICKET PLAY</div>
+
+    <nav>
+      <a href="#tickets">티켓 구경하기</a>
+      <a href="#cart">장바구니 🛒</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 첫 화면 소개 -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-label">SPECIAL MOMENTS</span>
+
+        <h1>
+          즐거운 순간을<br>
+          <span>티켓으로 만나보세요!</span>
+        </h1>
+
+        <p>
+          콘서트부터 영화, 스포츠까지!
+          특별한 하루를 지금 찾아보세요.
+        </p>
+
+        <a href="#tickets" class="hero-button">
+          티켓 구경하기 →
+        </a>
+      </div>
+    </section>
+
+    <!-- 티켓 검색과 목록 -->
+    <section class="ticket-section" id="tickets">
+
+      <div class="section-heading">
+        <div>
+          <p class="small-title">TICKET COLLECTION</p>
+          <h2>인기 티켓 🎫</h2>
+          <p>마음에 드는 티켓을 골라보세요.</p>
+        </div>
+      </div>
+
+      <!-- 티켓 검색창 -->
+      <div class="search-box">
+        <span>🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="티켓 이름을 검색해 보세요!"
+        >
+      </div>
+
+      <!-- 티켓 종류 선택 버튼 -->
+      <div class="category-buttons">
+        <button class="category-btn active" data-category="전체">
+          전체
+        </button>
+
+        <button class="category-btn" data-category="콘서트">
+          🎤 콘서트
+        </button>
+
+        <button class="category-btn" data-category="영화">
+          🎬 영화
+        </button>
+
+        <button class="category-btn" data-category="스포츠">
+          ⚽ 스포츠
+        </button>
+
+        <button class="category-btn" data-category="전시">
+          🖼️ 전시
+        </button>
+      </div>
+
+      <!-- 자바스크립트가 티켓을 여기에 보여줘요 -->
+      <div class="ticket-grid" id="ticketList"></div>
+
+      <!-- 검색 결과가 없을 때 보여줄 글자 -->
+      <p class="empty-message" id="emptyMessage">
+        검색 결과가 없어요.
+      </p>
+
+    </section>
+
+    <!-- 장바구니 -->
+    <section class="cart-section" id="cart">
+
+      <div class="section-heading">
+        <div>
+          <p class="small-title">MY SHOPPING CART</p>
+          <h2>나의 장바구니 🛒</h2>
+          <p>담은 티켓을 확인해 보세요.</p>
+        </div>
+
+        <span class="cart-count" id="cartCount">0개</span>
+      </div>
+
+      <!-- 장바구니 상품 목록 -->
+      <div id="cartList" class="cart-list">
+        <p class="cart-empty">
+          아직 담은 티켓이 없어요.
+        </p>
+      </div>
+
+      <!-- 총가격 -->
+      <div class="cart-total">
+        <span>총 결제 금액</span>
+        <strong id="totalPrice">0원</strong>
+      </div>
+
+      <button id="checkoutButton" class="checkout-button">
+        구매하기
+      </button>
+
+      <p class="notice">
+        ※ 연습용 사이트입니다. 실제 결제는 진행되지 않아요.
+      </p>
+
+    </section>
+  </main>
+
+  <!-- 아래쪽 안내 -->
+  <footer class="footer">
+    <h3>🎟️ TICKET PLAY</h3>
+    <p>즐거운 순간을 함께하는 티켓샵</p>
+    <p>© 2026 TICKET PLAY. Practice Website.</p>
+  </footer>
+
+  <!-- JavaScript 파일 연결하기 -->
+  <script src="script.js"></script>
+
+</body>
+</html>
